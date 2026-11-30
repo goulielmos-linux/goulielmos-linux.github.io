@@ -5,3 +5,4 @@ indexed-deltas=true
 
 [flatpak]
 title=MultiPak
+redirect-url=https://blacksignum.github.io/multipak/repo/
